@@ -42,3 +42,8 @@ print(marks.T)
 #Reshape the array into 3 rows and 5 columns
 print(marks.reshape(3,5))
 #Find the student index with the highest average marks.
+avg = marks.mean(axis = 1)
+highavg = np.max(avg)
+print(highavg)
+
+
