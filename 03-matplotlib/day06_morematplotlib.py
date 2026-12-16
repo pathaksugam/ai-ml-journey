@@ -18,3 +18,5 @@ plt.xlabel("Study hours")
 plt.ylabel("Marks")
 plt.grid()
 plt.show()
+
+
