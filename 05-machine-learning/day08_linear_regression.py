@@ -32,3 +32,23 @@ plt.show()
 
 print("Slope:", model.coef_[0])
 print("Intercept:", model.intercept_)
+
+from sklearn.metrics import mean_absolute_error
+
+predictions = model.predict(X)
+
+mae = mean_absolute_error(y, predictions)
+
+print("MAE:", mae)
+
+from sklearn.metrics import mean_squared_error
+
+mse = mean_squared_error(y, predictions)
+
+print("MSE:", mse)
+
+from sklearn.metrics import r2_score
+
+r2 = r2_score(y, predictions)
+
+print("R²:", r2)
