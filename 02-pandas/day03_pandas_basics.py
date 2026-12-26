@@ -1,20 +1,20 @@
-# import pandas as pd
+import pandas as pd
 
-# marks = pd.Series([75, 90, 60, 85])
+marks = pd.Series([75, 90, 60, 85])
 
-# print(marks)
+print(marks)
 
 
-# data = {
-#     "Name": ["Ram", "Sita", "Hari", "Gita"],
-#     "Math": [75, 90, 60, 85],
-#     "Physics": [80, 95, 70, 88],
-#     "Programming": [85, 92, 65, 90]
-# }
+data = {
+    "Name": ["Ram", "Sita", "Hari", "Gita"],
+    "Math": [75, 90, 60, 85],
+    "Physics": [80, 95, 70, 88],
+    "Programming": [85, 92, 65, 90]
+}
 
-# df = pd.DataFrame(data)
+df = pd.DataFrame(data)
 
-# print(df)
+print(df)
 import pandas as pd
 
 data = {

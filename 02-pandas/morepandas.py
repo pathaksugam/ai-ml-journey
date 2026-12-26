@@ -1,16 +1,16 @@
-# import pandas as pd
-# data = {
-#     "Name": ["Ram", "Sita", "Hari", "Gita"],
-#     "Math": [75, 90, None, 85],
-#     "Physics": [80, None, 70, 88]
-# }
+import pandas as pd
+data = {
+    "Name": ["Ram", "Sita", "Hari", "Gita"],
+    "Math": [75, 90, None, 85],
+    "Physics": [80, None, 70, 88]
+}
 
-# df = pd.DataFrame(data)
+df = pd.DataFrame(data)
 
-# print(df.isnull())
-# print(df.isnull().sum())
-# print(df.dropna())
-# print(df.fillna(0))
+print(df.isnull())
+print(df.isnull().sum())
+print(df.dropna())
+print(df.fillna(0))
 import pandas as pd
 
 data = {
