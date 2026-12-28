@@ -38,3 +38,10 @@ print("Accuracy:", accuracy)
 probabilities = model.predict_proba(X_test)
 
 print(probabilities)
+
+from sklearn.metrics import confusion_matrix
+
+cm = confusion_matrix(y_test, predictions)
+
+print("Confusion Matrix:")
+print(cm)
