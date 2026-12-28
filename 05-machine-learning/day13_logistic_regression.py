@@ -34,3 +34,7 @@ print("Predicted results:", predictions)
 accuracy = accuracy_score(y_test, predictions)
 
 print("Accuracy:", accuracy)
+
+probabilities = model.predict_proba(X_test)
+
+print(probabilities)
