@@ -45,3 +45,9 @@ cm = confusion_matrix(y_test, predictions)
 
 print("Confusion Matrix:")
 print(cm)
+
+from sklearn.metrics import precision_score, recall_score, f1_score
+
+print("Precision:", precision_score(y_test, predictions))
+print("Recall:", recall_score(y_test, predictions))
+print("F1 Score:", f1_score(y_test, predictions))
