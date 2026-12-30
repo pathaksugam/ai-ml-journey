@@ -52,3 +52,5 @@ from sklearn.metrics import r2_score
 r2 = r2_score(y, predictions)
 
 print("R²:", r2)
+
+#some random comments
