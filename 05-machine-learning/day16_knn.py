@@ -25,7 +25,7 @@ X_test = scaler.transform(X_test)
 
 from sklearn.neighbors import KNeighborsClassifier  
 
-model = KNeighborsClassifier(n_neighbors=7)
+model = KNeighborsClassifier(n_neighbors=5)
 
 model.fit(X_train, y_train)
 
