@@ -25,7 +25,7 @@ scaler = StandardScaler()
 X_train = scaler.fit_transform(X_train)
 X_test = scaler.transform(X_test)
 
-model = SVC(kernel="linear")
+model = SVC(kernel="linear", C=100)
 
 model.fit(X_train, y_train)
 
